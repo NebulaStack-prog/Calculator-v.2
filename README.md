@@ -13,13 +13,13 @@
 | Platform | Windows / Python |
 | Status | Legacy |
 
-## Overview
+## 📖 Overview
 
 Calculator v.2 is an extended version of the original NESTIMS calculator, combining mathematical operations with graphical visualization.
 
 Built upon Calculator v.1, the project introduces graph plotting, an improved interface and additional mathematical tools.
 
-## Features
+## ✨ Features
 
 - Arithmetic and scientific calculations
 - Number theory operations
@@ -33,22 +33,17 @@ Built upon Calculator v.1, the project introduces graph plotting, an improved in
 - Persistent calculation history
 - Formula previews and dynamic input fields
 
-## Technology Stack
+## 🛠 Technology Stack
 
 Python, Tkinter, NumPy, Matplotlib and JSON.
 
-## Installation
+## 📦 Installation
 
-Download the Windows executable from [GitHub Releases](https://github.com/NebulaStack-prog/Calculator-v.2/releases/tag/v1.0).
+- Download the Windows executable from [GitHub Releases](https://github.com/NebulaStack-prog/Calculator-v.2/releases/tag/v1.0).
 
-To run from source, install Python with Tkinter support and the required packages:
+- Or run with Python: [Original source code](Calculator_v.2.py). Requires Tkinter, NumPy and Matplotlib (`python -m pip install numpy matplotlib`).
 
-```bash
-python -m pip install numpy matplotlib
-python Calculator_v.2.py
-```
-
-## Screenshots
+## 📷 Screenshots
 
 ![Calculator interface](Calc_v.2_1.png)
 
@@ -60,13 +55,13 @@ python Calculator_v.2.py
 
 ![Additional screenshot](Calc_v.2_5.png)
 
-## Documentation
+## 📄 Documentation
 
 - [Russian documentation](Calculator_v.2_RU.md)
 - [English documentation](Calculator_v.2_EN.md)
 - [Original source code](Calculator_v.2.py)
 
-## Testing
+## 🧪 Testing
 
 ```bash
 python -m unittest discover -s tests -v
@@ -74,17 +69,17 @@ python -m unittest discover -s tests -v
 
 The tests cover mathematical methods without opening the GUI. A known legacy tangent-domain bug at angles such as 270 degrees is marked as an expected failure. GUI behavior and graph rendering are not covered.
 
-## Project Status
+## 📊 Project Status
 
 Calculator v.2 is preserved as a historical release of NESTIMS Phase I, documenting the transition from numerical calculations to mathematical visualization.
 
-## Related Projects
+## 🔗 Related Projects
 
 - [Calculator v.1](https://github.com/NebulaStack-prog/Calculator-v.1)
 - [Calculator v.3](https://github.com/NebulaStack-prog/Calculator-v.3)
 - [Calculator v.4](https://github.com/NebulaStack-prog/Calculator-v.4)
 
-## Explore NESTIMS
+## 🌐 Explore NESTIMS
 
 [HELLO-USER](https://github.com/NebulaStack-prog/HELLO-USER) · [Infotech](https://github.com/NebulaStack-prog/NebulaStack-Infotech)
 
