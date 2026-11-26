@@ -13,6 +13,8 @@
 | Platform | Windows / Python |
 | Status | Legacy |
 
+> [![CI](https://github.com/NebulaStack-prog/Calculator-v.2/actions/workflows/ci.yml/badge.svg)](https://github.com/NebulaStack-prog/Calculator-v.2/actions/workflows/ci.yml)
+
 ## 📖 Overview
 
 Calculator v.2 is an extended version of the original NESTIMS calculator, combining mathematical operations with graphical visualization.
