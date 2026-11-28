@@ -62,6 +62,7 @@ Built upon Calculator v.1, the project introduces graph plotting, an improved in
 ## 📄 Documentation
 
 - Russian documentation: [more...](Calculator_v.2_RU.md)
+  
 - English documentation: [more...](Calculator_v.2_EN.md)
 
 ## 📊 Project Status
