@@ -55,9 +55,9 @@ Built upon Calculator v.1, the project introduces graph plotting, an improved in
 
 ## 📦 Installation
 
-- Download the Windows executable from Releases: [](https://github.com/NebulaStack-prog/Calculator-v.2/releases/tag/v1.0).
+- Download the Windows executable from Releases: [more...](https://github.com/NebulaStack-prog/Calculator-v.2/releases/tag/v1.0)
 
-- Or run with Python original source code: [more...](Calculator_v.2.py). 
+- Or run with Python original source code: [more...](Calculator_v.2.py)
 
 ## 📄 Documentation
 
