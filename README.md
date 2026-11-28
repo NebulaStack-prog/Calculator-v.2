@@ -47,7 +47,11 @@ Built upon Calculator v.1, the project introduces graph plotting, an improved in
 
 ## 🛠 Technology Stack
 
-Python, Tkinter, NumPy, Matplotlib and JSON.
+- Python
+- Tkinter
+- NumPy
+- Matplotlib
+- JSON
 
 ## 📦 Installation
 
