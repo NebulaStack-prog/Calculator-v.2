@@ -41,11 +41,20 @@ Python, Tkinter, NumPy, Matplotlib and JSON.
 
 ## 📦 Installation
 
-- Download the Windows executable from [GitHub Releases](https://github.com/NebulaStack-prog/Calculator-v.2/releases/tag/v1.0).
+- Download the Windows executable from Releases: [](https://github.com/NebulaStack-prog/Calculator-v.2/releases/tag/v1.0).
 
-- Or run with Python: [Original source code](Calculator_v.2.py). Requires Tkinter, NumPy and Matplotlib (`python -m pip install numpy matplotlib`).
+- Or run with Python original source code: [more...](Calculator_v.2.py). 
 
-## 📷 Screenshots
+## 📄 Documentation
+
+- [Russian documentation](Calculator_v.2_RU.md)
+- [English documentation](Calculator_v.2_EN.md)
+
+## 📊 Project Status
+
+Calculator v.2 is preserved as a historical release of NESTIMS Phase I, documenting the transition from numerical calculations to mathematical visualization.
+
+## 📸 Screenshots
 
 ![Calculator interface](Calc_v.2_1.png)
 
@@ -56,37 +65,5 @@ Python, Tkinter, NumPy, Matplotlib and JSON.
 ![Graph example](Calc_v.2_4.png)
 
 ![Additional screenshot](Calc_v.2_5.png)
-
-## 📄 Documentation
-
-- [Russian documentation](Calculator_v.2_RU.md)
-- [English documentation](Calculator_v.2_EN.md)
-- [Original source code](Calculator_v.2.py)
-
-## 🧪 Testing
-
-```bash
-python -m unittest discover -s tests -v
-```
-
-The tests cover mathematical methods without opening the GUI. A known legacy tangent-domain bug at angles such as 270 degrees is marked as an expected failure. GUI behavior and graph rendering are not covered.
-
-## 📊 Project Status
-
-Calculator v.2 is preserved as a historical release of NESTIMS Phase I, documenting the transition from numerical calculations to mathematical visualization.
-
-## 🔗 Related Projects
-
-- [Calculator v.1](https://github.com/NebulaStack-prog/Calculator-v.1)
-- [Calculator v.3](https://github.com/NebulaStack-prog/Calculator-v.3)
-- [Calculator v.4](https://github.com/NebulaStack-prog/Calculator-v.4)
-
-## 🌐 Explore NESTIMS
-
-[HELLO-USER](https://github.com/NebulaStack-prog/HELLO-USER) · [Infotech](https://github.com/NebulaStack-prog/NebulaStack-Infotech)
-
----
-
-**NESTIMS · Est. 2025**
 
 © NESTIMS
