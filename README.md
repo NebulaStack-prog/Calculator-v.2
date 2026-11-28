@@ -24,15 +24,25 @@ Built upon Calculator v.1, the project introduces graph plotting, an improved in
 ## ✨ Features
 
 - Arithmetic and scientific calculations
+
 - Number theory operations
+
 - Linear and quadratic equation solving
+
 - Trigonometric functions
+
 - Function and equation plotting
+
 - Linear, quadratic and hyperbolic graphs
+
 - Trigonometric graphs
+
 - Circles and absolute-value graphs
+
 - Implicit heart-shaped curve
+
 - Persistent calculation history
+
 - Formula previews and dynamic input fields
 
 ## 🛠 Technology Stack
